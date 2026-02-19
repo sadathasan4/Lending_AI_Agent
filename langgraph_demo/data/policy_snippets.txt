@@ -1,0 +1,20 @@
+BRAC Bank (demo) — Retail Lending Policy Snippets (Teaching Sample)
+
+1) Personal loan affordability:
+- Debt service ratio (DSR) should be <= 50% for salaried customers.
+- For informal income, require additional proof (trade license, bank statement trends).
+
+2) KYC basics:
+- NID verification required.
+- Address verification preferred (utility bill / bank account KYC).
+
+3) AML red flags:
+- Frequent cash deposits with no clear business rationale.
+- Mismatch between declared income and transaction volume.
+
+4) Credit bureau:
+- If recent delinquencies within last 12 months -> escalate / consider decline.
+- If multiple active loans -> consider tightening exposure.
+
+5) Underwriting:
+- Always document: income, obligations, stability, purpose, and repayment capacity.
